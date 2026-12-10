@@ -43,8 +43,7 @@ I'm an **AI & Software Engineering graduate** from the Multidisciplinary Faculty
 
 - **Bachelor's Degree — Artificial Intelligence and Software Engineering** (2023 – 2026)
   Multidisciplinary Faculty of Ouarzazate, Ibn Zohr University — 3-year integrated program (including the DEUG cycle) focused on advanced software engineering and AI.
-- **High School Diploma — Physical Sciences** (2022 – 2023)
-  Mohammed VI Qualifying High School, Alnif
+
 
 ## 🌍 Languages
 
