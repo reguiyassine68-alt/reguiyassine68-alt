@@ -8,46 +8,7 @@
 
 </div>
 
-## 👋 Hi, I'm Yassine
 
-I'm an **AI & Software Engineering graduate** from the Multidisciplinary Faculty of Ouarzazate, Ibn Zohr University (2023 – 2026). I have a strong background in artificial intelligence, software development, databases and web development, and I'm now **studying in a Master's program in AI** to deepen my knowledge, develop my research skills and contribute to innovative projects in AI and digital technologies.
-
-## 🎯 Focus
-
-- **Artificial Intelligence** — AI, RAG, Machine Learning, Deep Learning
-- **Software Development** — Python, C, C++, Java, JavaScript, SQL
-- **Web & Mobile** — HTML5, CSS3, JavaScript, Django, React Native, Firebase
-
-## 🏆 Competitions & Awards
-
-| Year | Event | Result | Organizer |
-| ---- | ----- | ------ | --------- |
-| Oct 2026 | Hackathon SIYAHA | 🥇 1st Regional Prize | Ministry of Youth, Culture and Communication — Regional Directorate of Drâa-Tafilalet, Tinghir |
-| Jun 2026 | Rally AI Hackathon | 🎓 Mentor | Ministry of Digital Transition and Administrative Reform |
-| Mar 2026 | RamadanAI Hackathon | 🥇 1st National Prize (also 1st for Drâa-Tafilalet) | Ministry of Digital Transition and Administrative Reform |
-
-- **RamadanAI Hackathon** — Co-founder & Lead Developer; won first prize nationwide for an AI-based technological solution.
-- **Rally AI Hackathon** — selected to mentor, guide and evaluate student teams building AI-based solutions.
-
-## 🛠️ Engineering Stack
-
-| Category | Technologies |
-| -------- | ------------ |
-| Artificial Intelligence | RAG · Machine Learning · Deep Learning |
-| Languages | Python · C · C++ · Java · JavaScript · SQL |
-| Web | HTML5 · CSS3 · JavaScript |
-| Databases | MySQL |
-| Frameworks & Libraries | Django · React Native · Firebase · NumPy · Pandas · Matplotlib · Scikit-learn |
-
-## 🎓 Education
-
-- **Bachelor's Degree — Artificial Intelligence and Software Engineering** (2023 – 2026)
-  Multidisciplinary Faculty of Ouarzazate, Ibn Zohr University — 3-year integrated program (including the DEUG cycle) focused on advanced software engineering and AI.
-
-
-## 🌍 Languages
-
-Arabic (Native) · English (Fluent) · French (Intermediate)
 
 ## 📫 Connect
 
