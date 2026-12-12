@@ -11,7 +11,7 @@
 <p align="center">
   <img src="./stack.svg" alt="Python, C, C++, Java, JavaScript, MySQL, NumPy, Pandas, Matplotlib, Scikit-learn, HTML5, CSS3, Django, React Native, Firebase, AI, RAG, Machine Learning, Deep Learning, SQL" width="600">
 </p>
-## 📫 Connect
+## Connect
 
 <p>
   <a href="https://github.com/reguiyassine68-alt"><img src="https://img.shields.io/badge/GitHub-reguiyassine68--alt-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
